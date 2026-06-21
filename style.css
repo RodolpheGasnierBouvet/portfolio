@@ -1,0 +1,370 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f1f5f9;
+
+    color:#1e293b;
+
+    min-height:100vh;
+
+    position:relative;
+}
+
+/* ========================= */
+/* HALO DECORATIF */
+/* ========================= */
+
+.abstract-shape{
+
+    width:500px;
+
+    height:500px;
+
+    position:fixed;
+
+    bottom:-200px;
+
+    right:-150px;
+
+    background:linear-gradient(
+        135deg,
+        #3b82f6,
+        #60a5fa
+    );
+
+    border-radius:50%;
+
+    filter:blur(150px);
+
+    opacity:0.25;
+
+    z-index:-1;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header{
+
+    background:#0f172a;
+
+    color:white;
+
+    padding:30px;
+}
+
+.logo{
+
+    text-align:center;
+}
+
+.main-title{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+}
+
+.logo p{
+
+    margin-top:10px;
+
+    color:#cbd5e1;
+}
+
+/* ========================= */
+/* MENU */
+/* ========================= */
+
+nav ul{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-top:20px;
+
+    list-style:none;
+
+    flex-wrap:wrap;
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+    transition:0.3s;
+}
+
+nav a:hover{
+
+    color:#60a5fa;
+}
+
+/* ========================= */
+/* CONTENU */
+/* ========================= */
+
+section{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:60px 0;
+}
+
+section h2{
+
+    color:#0f172a;
+
+    margin-bottom:25px;
+
+    font-size:2rem;
+}
+
+section > p{
+
+    text-align:justify;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+}
+
+/* ========================= */
+/* PAGE ACCUEIL */
+/* ========================= */
+
+.hero{
+
+    text-align:center;
+}
+
+.hero h2{
+
+    font-size:2.8rem;
+
+    margin-bottom:20px;
+}
+
+.hero p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    text-align:center;
+}
+
+/* ========================= */
+/* CARTES */
+/* ========================= */
+
+.stage-card,
+.competence-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+    margin-bottom:30px;
+}
+
+.stage-card h3,
+.competence-card h3{
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+}
+
+.stage-card h4,
+.competence-card h4{
+
+    margin-top:25px;
+
+    margin-bottom:10px;
+
+    color:#0f172a;
+}
+
+.stage-card p,
+.competence-card p{
+
+    text-align:justify;
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+}
+
+.stage-card ul,
+.competence-card ul{
+
+    margin-left:30px;
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+}
+
+/* ========================= */
+/* COMPETENCES */
+/* ========================= */
+
+.horizontal-scroll{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+.competence-card{
+
+    width:100%;
+}
+
+/* ========================= */
+/* SAE */
+/* ========================= */
+
+.sae-vertical{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+/* ========================= */
+/* IMAGES */
+/* ========================= */
+
+.project-image{
+
+    margin-top:25px;
+
+    margin-bottom:25px;
+}
+
+.project-image img{
+
+    width:65%;
+
+    display:block;
+
+    margin:20px auto;
+
+    border:1px solid black;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.caption{
+
+    text-align:center;
+
+    font-style:italic;
+
+    color:#64748b;
+
+    margin-bottom:20px;
+}
+
+/* ========================= */
+/* SEPARATEURS */
+/* ========================= */
+
+hr{
+
+    margin-top:30px;
+
+    margin-bottom:30px;
+
+    border:none;
+
+    border-top:1px solid #d1d5db;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+
+    background:#0f172a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:50px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:900px){
+
+    .main-title{
+
+        font-size:2rem;
+    }
+
+    nav ul{
+
+        gap:15px;
+    }
+
+    section{
+
+        width:95%;
+    }
+
+    .project-image img{
+
+        width:95%;
+    }
+
+    .stage-card,
+    .competence-card{
+
+        padding:25px;
+    }
+
+}
